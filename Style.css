@@ -1,0 +1,15 @@
+h1{
+    text-align: center;
+}
+.headergrid{
+    display: grid;
+    grid-template-columns: 6% 20% 4% 10% 20% 10% 4% 20% 6%;
+    grid-template-rows: auto;
+    grid-template-areas:
+    " rubrik rubrik rubrik rubrik rubrik rubrik rubrik rubrik rubrik"
+    ". . . start start start . . ."
+    ". arkiv . . . . . score ."
+    ". . . . kontakt . . . ."
+
+
+}
